@@ -2,10 +2,18 @@
 !! 8ₜₑₑₙ  !! 
 
 • INT and C+H freely, IDM making friends ♡ 
-    
+. 
 
- ෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊
 
+
+
+ 
+    ⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊
+
+
+
+
+. 
 
 I like:
 -anime, mangas, Yaoi, manhua, manhwa, Yuri, drawing, fun, cats,animals and eating I'm such a phat ass
