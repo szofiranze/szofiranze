@@ -1,7 +1,10 @@
-✦.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can call me any gender IDM! 
+✦.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
 !! 8ₜₑₑₙ  !! 
 
-• INT and C+H freely, IDM making friends ♡ ෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚𖥧
+• INT and C+H freely, IDM making friends ♡ 
+    
+
+ ෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊
 
 
 I like:
@@ -17,4 +20,4 @@ fandoms im in:
 
 !! ᗩᒪՏO ᗪOᑎ'T ᑕOᑭY ᗰY ՏKIᑎՏ  !! ₜₕₐₙₖ ᵧₒᵤ ᵦₒₒₛ  ~ ₗᵤᵥₜₕ. ᵥₘₚₚₚ    .    ✦
 
-<img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" />
+<img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" /> - ₗₒᵥₑ ₜₕᵢₛ. ᵥₐₘₚᵢᵣₑ! 
