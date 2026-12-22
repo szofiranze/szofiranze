@@ -1,1 +1,20 @@
-# -
+✦.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can call me any gender IDM! 
+!! 8ₜₑₑₙ  !! 
+
+• INT and C+H freely, IDM making friends ♡ ෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚𖥧
+
+
+I like:
+-anime, mangas, Yaoi, manhua, manhwa, Yuri, drawing, fun, cats,animals and eating I'm such a phat ass
+
+
+I dislike:
+-rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS etc etc. 
+
+
+fandoms im in:
+- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6  !! and etc etc I forgor the rest😭
+
+!! ᗩᒪՏO ᗪOᑎ'T ᑕOᑭY ᗰY ՏKIᑎՏ  !! ₜₕₐₙₖ ᵧₒᵤ ᵦₒₒₛ  ~ ₗᵤᵥₜₕ. ᵥₘₚₚₚ    .    ✦
+
+<img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" />
