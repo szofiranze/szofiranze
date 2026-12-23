@@ -2,13 +2,10 @@
 
 !! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
 
-FOLLOW MY INSTAGRAM FOR DRAWINGS AND CUTE 
-CATS!! : vampszofilvrthhflx
-
 
 ꈍ◡ꈍ
 
-DC: Wanwann8 
+  .    𝘩𝘶𝘯𝙜𝙖𝙧𝙞𝙖𝙣/ₛₗₒᵥₐₖ/ᵉⁿᵍˡᶦˢʰ  . 
 
 
 . <img width="545" height="562" alt="1000055637" src="https://github.com/user-attachments/assets/1fd315b8-ec25-40bb-bcd4-4322e51c4024" />
@@ -25,6 +22,14 @@ I'm a bit of a freakster👀
     ⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊˚෴𖥧𖤣𖥧෴˚₊𖥧෴⚘₊
 
 
+
+𝙢𝙮 𝙩𝙤𝙥 𝙛𝙖𝙫𝙤𝙧𝙞𝙩𝙚 𝙔𝙤𝙪𝙩𝙪𝙗𝙚𝙧𝙨!! 
+
+1- Balarke 
+2- 3fs
+3- Case oh
+4- Mannin
+5- Csúb Az ürmedve!. 
 
 
 . 
