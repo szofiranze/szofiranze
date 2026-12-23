@@ -2,7 +2,7 @@
 !! 8ₜₑₑₙ  !! 𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
 
 . 
-I'm a bit of a reakster👀
+I'm a bit of a freakster👀
 
 • INT and C+H freely, IDM making friends ♡ 
 . 
