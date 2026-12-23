@@ -39,16 +39,16 @@ I'm a bit of a freakster👀
 
 . 
 
-I like:
+Ｉ ｌｉｋｅ :
 -anime,Instagram, mangas, Yaoi, manhua, manhwa, Yuri, drawing,Analog horrors, cats,Visual novels,animals and eating I'm such a phat ass
 
 
-I dislike:
--rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl etc etc. dont even try to lie(alx) 😂 Tiktok
+Ｉ ｄｉｓｌｉｋｅ :
+-rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl, liars etc etc. dont even try to lie(alx) 😂 + Tiktok
 
  <img width="220" height="300" alt="1000055638" src="https://github.com/user-attachments/assets/b8bd622c-e6e2-4bf6-b8e7-d4281075e5a8" />
 
-fandoms im in:
+fandoms I'ᗰ 𝙞𝙣:
 - Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors! and etc etc I forgor the rest😭
 
 
