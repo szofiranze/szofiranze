@@ -24,7 +24,7 @@ I like:
 
 
 I dislike:
--rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS etc etc. dont even try to lie(alx) 😂
+-rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl etc etc. dont even try to lie(alx) 😂
 
  <img width="220" height="300" alt="1000055638" src="https://github.com/user-attachments/assets/b8bd622c-e6e2-4bf6-b8e7-d4281075e5a8" />
 
@@ -35,7 +35,8 @@ fandoms im in:
 
 -
 
-<img width="190" height="150" alt="1000055639" src="https://github.com/user-attachments/assets/b173d284-89df-4b0b-b7cd-24adaac462e6" />
+՞߹ - ߹՞  
+ᴵ ᵈʳᶦⁿᵏ ʸᵒᵘʳ ᵇˡᵒᵒᵈ~
 
 
 !! ᗩᒪՏO ᗪOᑎ'T ᑕOᑭY ᗰY ՏKIᑎՏ  !! ₜₕₐₙₖ ᵧₒᵤ ᵦₒₒₛ  ~ ₗᵤᵥₜₕ. ᵥₘₚₚₚ    .    ✦
