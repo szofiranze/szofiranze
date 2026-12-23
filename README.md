@@ -21,12 +21,15 @@ I like:
 
 
 I dislike:
--rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS etc etc. 
+-rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS etc etc. (alx) 😂
 
 
 fandoms im in:
 - Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK!! and etc etc I forgor the rest😭
-- <img width="736" height="736" alt="1000055636" src="https://github.com/user-attachments/assets/63697d9c-8bf2-4ed1-917e-6566b4b3f7aa" />
+
+
+
+-
 
 
 
