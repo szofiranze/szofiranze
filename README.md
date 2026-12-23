@@ -1,10 +1,12 @@
 ✦.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
 !! 8ₜₑₑₙ  !! 𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
+
+. 
 I'm a bit of a reakster👀
 
 • INT and C+H freely, IDM making friends ♡ 
 . 
- ౨ৎ       ƚαƙҽɳ  ! 
+ ౨ৎ     .  ƚαƙҽɳ     .    ! 
 
 
 
@@ -17,7 +19,7 @@ I'm a bit of a reakster👀
 . 
 
 I like:
--anime, mangas, Yaoi, manhua, manhwa, Yuri, drawing, fun, cats,animals and eating I'm such a phat ass
+-anime, mangas, Yaoi, manhua, manhwa, Yuri, drawing, fun, cats,Visual novels,animals and eating I'm such a phat ass
 
 
 I dislike:
@@ -25,7 +27,7 @@ I dislike:
 
 
 fandoms im in:
-- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK!! and etc etc I forgor the rest😭
+- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual novels !! and etc etc I forgor the rest😭
 
 
 
