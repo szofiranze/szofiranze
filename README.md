@@ -1,5 +1,11 @@
-✦.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
-!! 8ₜₑₑₙ  !! 𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
+.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
+
+!! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
+
+FOLLOW MY INSTAGRAM FOR DRAWINGS AND CUTE 
+CATS!! : vampszofilvrthhflx
+DC: Wanwann8 
+
 
 . <img width="545" height="562" alt="1000055637" src="https://github.com/user-attachments/assets/1fd315b8-ec25-40bb-bcd4-4322e51c4024" />
 
