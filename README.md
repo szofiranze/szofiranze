@@ -26,7 +26,8 @@ I dislike:
 
 fandoms im in:
 - Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK!! and etc etc I forgor the rest😭
-- <img width="735" height="756" alt="1000055635" src="https://github.com/user-attachments/assets/88863a6a-ae28-42c5-afeb-92ff3240ddbc" />
+- <img width="736" height="736" alt="1000055636" src="https://github.com/user-attachments/assets/63697d9c-8bf2-4ed1-917e-6566b4b3f7aa" />
+
 
 
 !! ᗩᒪՏO ᗪOᑎ'T ᑕOᑭY ᗰY ՏKIᑎՏ  !! ₜₕₐₙₖ ᵧₒᵤ ᵦₒₒₛ  ~ ₗᵤᵥₜₕ. ᵥₘₚₚₚ    .    ✦
