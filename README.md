@@ -61,4 +61,4 @@ fandoms I'ᗰ 𝙞𝙣:
 
 !! ᗩᒪՏO ᗪOᑎ'T ᑕOᑭY ᗰY ՏKIᑎՏ  !! ₜₕₐₙₖ ᵧₒᵤ ᵦₒₒₛ  ~ ₗᵤᵥₜₕ. ᵥₘₚₚₚ    .    ✦
 
-<img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" /> - ₗₒᵥₑ ₜₕᵢₛ. ᵥₐₘₚᵢᵣₑ! 
+<img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" /> (Art 𝐁𝐲 𝙇𝙖𝙡𝙖𝙩𝙤𝙡𝙖𝙩𝙩𝙤 on Instagram!!) peak artist I recommend a follow for them!! -ₗₒᵥₑ ₜₕᵢₛ. ᵥₐₘₚᵢᵣₑ! 
