@@ -26,6 +26,7 @@ I like:
 I dislike:
 -rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS etc etc. dont even try to lie(alx) 😂
 
+ <img width="220" height="300" alt="1000055638" src="https://github.com/user-attachments/assets/b8bd622c-e6e2-4bf6-b8e7-d4281075e5a8" />
 
 fandoms im in:
 - Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual novels !! and etc etc I forgor the rest😭
