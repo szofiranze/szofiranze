@@ -26,9 +26,13 @@ I'm a bit of a freakster👀
 𝙢𝙮 𝙩𝙤𝙥 𝙛𝙖𝙫𝙤𝙧𝙞𝙩𝙚 𝙔𝙤𝙪𝙩𝙪𝙗𝙚𝙧𝙨!! 
 
 1- Balarke 
-2- 3fs
+
+2- 3fs  
+
 3- Case oh
+
 4- Mannin
+
 5- Csúb Az ürmedve!. 
 
 
