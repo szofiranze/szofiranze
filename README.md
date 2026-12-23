@@ -49,7 +49,7 @@ I'm a bit of a freakster👀
  <img width="220" height="300" alt="1000055638" src="https://github.com/user-attachments/assets/b8bd622c-e6e2-4bf6-b8e7-d4281075e5a8" />
 
 fandoms I'ᗰ 𝙞𝙣:
-- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors, Balan wonderworld , Steps etc etc I forgor the rest😭
+- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors, Slow Damage, Dramatic Murder, Balan wonderworld , Steps etc etc I forgor the rest😭
 
 
 
