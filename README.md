@@ -26,6 +26,7 @@ I'm a bit of a freakster👀
 𝙢𝙮 𝙩𝙤𝙥 𝙛𝙖𝙫𝙤𝙧𝙞𝙩𝙚 𝙔𝙤𝙪𝙩𝙪𝙗𝙚𝙧𝙨!! 
 
 1- Balarke 
+<img width="640" height="1137" alt="1000055560" src="https://github.com/user-attachments/assets/fc902c18-a004-438f-b3c7-cc31f8d88f25" />
 
 2- 3fs  
 
