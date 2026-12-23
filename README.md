@@ -7,7 +7,7 @@ I'm a bit of a freakster👀
 
 • INT and C+H freely, IDM making friends ♡ 
 . 
- ౨ৎ     .  ƚαƙҽɳ     .    ! 
+ ౨ৎ     .  ƚαƙҽɳ ᵦᵧ ₐₗₑₓ ♡   .    ! 
 
 
 
@@ -20,16 +20,16 @@ I'm a bit of a freakster👀
 . 
 
 I like:
--anime, mangas, Yaoi, manhua, manhwa, Yuri, drawing, fun, cats,Visual novels,animals and eating I'm such a phat ass
+-anime,Instagram, mangas, Yaoi, manhua, manhwa, Yuri, drawing,Analog horrors, cats,Visual novels,animals and eating I'm such a phat ass
 
 
 I dislike:
--rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl etc etc. dont even try to lie(alx) 😂
+-rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl etc etc. dont even try to lie(alx) 😂 Tiktok
 
  <img width="220" height="300" alt="1000055638" src="https://github.com/user-attachments/assets/b8bd622c-e6e2-4bf6-b8e7-d4281075e5a8" />
 
 fandoms im in:
-- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual novels !! and etc etc I forgor the rest😭
+- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors! and etc etc I forgor the rest😭
 
 
 
