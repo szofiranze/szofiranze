@@ -1,5 +1,5 @@
 ✦.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
-!! 8ₜₑₑₙ  !! 
+!! 8ₜₑₑₙ  !! 𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
 
 • INT and C+H freely, IDM making friends ♡ 
 . 
@@ -24,7 +24,7 @@ I dislike:
 
 
 fandoms im in:
-- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6  !! and etc etc I forgor the rest😭
+- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK!! and etc etc I forgor the rest😭
 
 !! ᗩᒪՏO ᗪOᑎ'T ᑕOᑭY ᗰY ՏKIᑎՏ  !! ₜₕₐₙₖ ᵧₒᵤ ᵦₒₒₛ  ~ ₗᵤᵥₜₕ. ᵥₘₚₚₚ    .    ✦
 
