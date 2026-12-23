@@ -1,10 +1,10 @@
 ✦.   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
 !! 8ₜₑₑₙ  !! 𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
-I'm a bit a freakster👀
+I'm a bit of a reakster👀
 
 • INT and C+H freely, IDM making friends ♡ 
 . 
-
+ ౨ৎ       ƚαƙҽɳ  ! 
 
 
 
@@ -21,7 +21,7 @@ I like:
 
 
 I dislike:
--rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS etc etc. (alx) 😂
+-rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS etc etc. dont even try to lie(alx) 😂
 
 
 fandoms im in:
