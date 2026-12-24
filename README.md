@@ -64,4 +64,4 @@ fandoms I'ᗰ 𝙞𝙣:
 <img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" /> (Art 𝐁𝐲 𝙇𝙖𝙡𝙖𝙩𝙤𝙡𝙖𝙩𝙩𝙤 on Instagram!!) peak artist I recommend a follow for them!! -ₗₒᵥₑ ₜₕᵢₛ. ᵥₐₘₚᵢᵣₑ! 
 
 <img width="2664" height="1200" alt="1000055773" src="https://github.com/user-attachments/assets/9eaca915-6312-4d80-9a59-b286e4eb0b28" />
-![Uploading 1000055793.png…]()
+!<img width="2664" height="1200" alt="1000055793" src="https://github.com/user-attachments/assets/1f3593ba-bb00-40a3-baf0-07dd246d30ca" />
