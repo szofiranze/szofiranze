@@ -7,6 +7,9 @@
 !! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
 
 
+<img width="471" height="480" alt="1000055987" src="https://github.com/user-attachments/assets/531c2fde-2b41-4db7-9d6e-be91197bc885" />
+
+
 ꈍ◡ꈍ ᗩՏK ᗰᗴ Iᖴ Yᗩᒪᒪ ᗯᗩᑎT ᗰᗴ TO ᗰᗩKᗴ ՏKIᑎՏ ᖴOᖇ YOᑌ! 
 
   .    𝘩𝘶𝘯𝙜𝙖𝙧𝙞𝙖𝙣/ₛₗₒᵥₐₖ/ᵉⁿᵍˡᶦˢʰ  . 
@@ -66,7 +69,8 @@ fandoms I'ᗰ 𝙞𝙣:
 -
 
 ՞߹ - ߹՞  
-ᴵ ᵈʳᶦⁿᵏ ʸᵒᵘʳ ᵇˡᵒᵒᵈ~
+ᴵ ᵈʳᶦⁿᵏ ʸᵒᵘʳ ᵇˡᵒᵒᵈ~    <img width="498" height="280" alt="1000055989" src="https://github.com/user-attachments/assets/25c9738a-cfed-49bb-9afc-ddd9418dd5a2" />
+
 
 
 !! ᗩᒪՏO ᗪOᑎ'T ᑕOᑭY ᗰY ՏKIᑎՏ  !! ₜₕₐₙₖ ᵧₒᵤ ᵦₒₒₛ  ~ ₗᵤᵥₜₕ. ᵥₘₚₚₚ    .    ✦
