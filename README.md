@@ -82,3 +82,17 @@ fandoms I'ᗰ 𝙞𝙣:
 !<img<img width="220" height="287" alt="1000055984" src="https://github.com/user-attachments/assets/0dd7953a-bf38-41d4-84dc-ae8cca18963c" />
  
 <img width="736" height="660" alt="1000055959" src="https://github.com/user-attachments/assets/0ff4ec1f-d343-42fe-90aa-3b809dd120e7" /> peak
+
+
+
+arts 
+
+<img width="1200" height="2664" alt="1000055735" src="https://github.com/user-attachments/assets/4cf81689-c9ae-45f5-952d-f10cd9942de9" />
+<img width="1440" height="2560" alt="1000055924" src="https://github.com/user-attachments/assets/a77d9faf-69db-45a0-b06a-358159e2c925" />
+<img width="1440" height="2560" alt="1000056045" src="https://github.com/user-attachments/assets/7cb5c101-28d7-4112-b8ea-100afd8382c8" />
+<img width="1440" height="2560" alt="1000056044" src="https://github.com/user-attachments/assets/ee7add72-3538-4d94-a086-d564e179571a" />
+so follow Instagram ok? good. :p 
+
+
+<img width="720" height="686" alt="1000055969" src="https://github.com/user-attachments/assets/988268d2-193a-4f4a-90dc-81f3aa57099e" />
+
