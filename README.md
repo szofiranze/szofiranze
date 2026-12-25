@@ -51,7 +51,7 @@ I'm a bit of a freakster👀
 Ｉ ｄｉｓｌｉｋｅ :
 -rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl, liars etc etc. dont even try to lie(alx) 😂 + Tiktok
 
- <img width="220" height="300" alt="1000055638" src="https://github.com/user-attachments/assets/b8bd622c-e6e2-4bf6-b8e7-d4281075e5a8" />
+ 
 
 fandoms I'ᗰ 𝙞𝙣:
 - Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors, Slow Damage, Dramatic Murder, Balan wonderworld , Steps etc etc I forgor the rest😭
@@ -69,5 +69,6 @@ fandoms I'ᗰ 𝙞𝙣:
 <img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" /> (Art 𝐁𝐲 𝙇𝙖𝙡𝙖𝙩𝙤𝙡𝙖𝙩𝙩𝙤 on Instagram!!) peak artist I recommend a follow for them!! -ₗₒᵥₑ ₜₕᵢₛ. ᵥₐₘₚᵢᵣₑ! 
 
 <img width="2664" height="1200" alt="1000055773" src="https://github.com/user-attachments/assets/9eaca915-6312-4d80-9a59-b286e4eb0b28" />
-!<img width="2664" height="1200" alt="1000055793" src="https://github.com/user-attachments/assets/1f3593ba-bb00-40a3-baf0-07dd246d30ca" />
+!<img<img width="220" height="287" alt="1000055984" src="https://github.com/user-attachments/assets/0dd7953a-bf38-41d4-84dc-ae8cca18963c" />
+ width="2664" height="1200" alt="1000055793" src="https://github.com/user-attachments/assets/1f3593ba-bb00-40a3-baf0-07dd246d30ca" />
 <img width="736" height="660" alt="1000055959" src="https://github.com/user-attachments/assets/0ff4ec1f-d343-42fe-90aa-3b809dd120e7" /> peak
