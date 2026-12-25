@@ -7,7 +7,8 @@
 !! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
 
 
-<img width="471" height="480" alt="1000055987" src="https://github.com/user-attachments/assets/531c2fde-2b41-4db7-9d6e-be91197bc885" />
+<img width="739" height="415" alt="1000055991" src="https://github.com/user-attachments/assets/6bf9fb09-7e2f-4f67-84bd-8cd2d6eabcab" />
+
 
 
 ꈍ◡ꈍ ᗩՏK ᗰᗴ Iᖴ Yᗩᒪᒪ ᗯᗩᑎT ᗰᗴ TO ᗰᗩKᗴ ՏKIᑎՏ ᖴOᖇ YOᑌ! 
