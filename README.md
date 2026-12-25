@@ -7,8 +7,7 @@
 !! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
 
 
-<img width="739" height="415" alt="1000055991" src="https://github.com/user-attachments/assets/6bf9fb09-7e2f-4f67-84bd-8cd2d6eabcab" />
-
+<img width="739" height="415" alt="1000055997" src="https://github.com/user-attachments/assets/758b272b-9b03-4cb3-b3a4-2ff3a0d21eef" />
 
 
 ꈍ◡ꈍ ᗩՏK ᗰᗴ Iᖴ Yᗩᒪᒪ ᗯᗩᑎT ᗰᗴ TO ᗰᗩKᗴ ՏKIᑎՏ ᖴOᖇ YOᑌ! 
@@ -45,6 +44,7 @@ I'm a bit of a freakster👀
 
 5- Csúb Az ürmedve!. 
 
+<img width="736" height="736" alt="1000055995" src="https://github.com/user-attachments/assets/de842ec5-d489-4e6f-b8f1-6ac2c5d9f30f" />
 
 . 
 
