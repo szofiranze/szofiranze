@@ -53,13 +53,12 @@ I'm a bit of a freakster👀
 
 
 Ｉ ｄｉｓｌｉｋｅ :
--rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl, liars + Tiktok
+-rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl, h0møphobia, or any LGBTQphobia , TQQ (the anime ew), liars + Tiktok
 etc etc  :ppp
 
  
 <img width="250" height="179" alt="1000055988" src="https://github.com/user-attachments/assets/5cadf288-40ba-4582-8711-5b78f80ab74c" />
 
-★
 
 
 
@@ -69,10 +68,10 @@ etc etc  :ppp
 
 
 
-☆
+
 
 fandoms I'ᗰ 𝙞𝙣:
-- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors, Slow Damage, Dramatic Murder, Balan wonderworld , Steps etc etc I forgor the rest😭
+- Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors, OM, DK, Slow Damage, Dramatic Murder, FRIED the wwebcomic FPE, DN, MC, WC, Balan wonderworld , Steps etc etc I forgor the rest😭
 
 
 
@@ -94,7 +93,7 @@ fandoms I'ᗰ 𝙞𝙣:
 
 
 
-arts 
+arts !! (not all) 
 
 <img width="1200" height="2664" alt="1000055735" src="https://github.com/user-attachments/assets/4cf81689-c9ae-45f5-952d-f10cd9942de9" />
 <img width="1440" height="2560" alt="1000055924" src="https://github.com/user-attachments/assets/a77d9faf-69db-45a0-b06a-358159e2c925" />
@@ -103,5 +102,9 @@ arts
 so follow Instagram ok? good. :p 
 
 
+ᬊ
+
+
 <img width="720" height="686" alt="1000055969" src="https://github.com/user-attachments/assets/988268d2-193a-4f4a-90dc-81f3aa57099e" />
+<img width="208" height="208" alt="1000056040" src="https://github.com/user-attachments/assets/712d585c-6e5b-4a28-927e-a3f3fab6597a" />
 
