@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="1000055975" src="https://github.com/user-attachments/assets/94dcc670-43fd-44c9-b6bd-1d847cb80735" />
+<img width="1920" height="1080" alt="1000055975" src="https://github.com/user-attachments/assets/94dcc670-43fd-44c9-b6bd-1d847cb80735" /> (artist on devianart) 
 .   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
 
 !! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
@@ -9,7 +9,8 @@
   .    𝘩𝘶𝘯𝙜𝙖𝙧𝙞𝙖𝙣/ₛₗₒᵥₐₖ/ᵉⁿᵍˡᶦˢʰ  . 
 
 
-. <img width="393" height="444" alt="1000055976" src="https://github.com/user-attachments/assets/d920a2a8-8873-4a72-a05b-9ec523d050e3" />
+. <img width="1280" height="756" alt="1000055977" src="https://github.com/user-attachments/assets/44cdaddf-6d88-4fde-acb7-acb939341341" />
+(artist on devianart) 
 
 I'm a bit of a freakster👀
 
