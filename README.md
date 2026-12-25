@@ -9,7 +9,7 @@
   .    𝘩𝘶𝘯𝙜𝙖𝙧𝙞𝙖𝙣/ₛₗₒᵥₐₖ/ᵉⁿᵍˡᶦˢʰ  . 
 
 
-. <img width="545" height="562" alt="1000055637" src="https://github.com/user-attachments/assets/1fd315b8-ec25-40bb-bcd4-4322e51c4024" />
+. <img width="393" height="444" alt="1000055976" src="https://github.com/user-attachments/assets/d920a2a8-8873-4a72-a05b-9ec523d050e3" />
 
 I'm a bit of a freakster👀
 
