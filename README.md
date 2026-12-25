@@ -70,5 +70,5 @@ fandoms I'ᗰ 𝙞𝙣:
 
 <img width="2664" height="1200" alt="1000055773" src="https://github.com/user-attachments/assets/9eaca915-6312-4d80-9a59-b286e4eb0b28" />
 !<img<img width="220" height="287" alt="1000055984" src="https://github.com/user-attachments/assets/0dd7953a-bf38-41d4-84dc-ae8cca18963c" />
- width="2664" height="1200" alt="1000055793" src="https://github.com/user-attachments/assets/1f3593ba-bb00-40a3-baf0-07dd246d30ca" />
+ 
 <img width="736" height="660" alt="1000055959" src="https://github.com/user-attachments/assets/0ff4ec1f-d343-42fe-90aa-3b809dd120e7" /> peak
