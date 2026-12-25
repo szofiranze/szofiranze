@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="1000055975" src="https://github.com/user-attachments/assets/94dcc670-43fd-44c9-b6bd-1d847cb80735" />
 .   ₕᵢᵢᵢ ₘᵧ ₙₐₘₑ ᵢₛ  Szofi she / her, you can use any gender IDM! 
 
 !! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
