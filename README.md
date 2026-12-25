@@ -51,8 +51,9 @@ I'm a bit of a freakster👀
 Ｉ ｄｉｓｌｉｋｅ :
 -rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl, liars etc etc. dont even try to lie(alx) 😂 + Tiktok
 
-<img width="220" height="287" alt="1000055984" src="https://github.com/user-attachments/assets/a9dc1cfa-59b3-4cc3-a553-85b4a6556fe3" />
+
  
+<img width="250" height="179" alt="1000055988" src="https://github.com/user-attachments/assets/5cadf288-40ba-4582-8711-5b78f80ab74c" />
 
 
 
