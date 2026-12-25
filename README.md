@@ -51,7 +51,11 @@ I'm a bit of a freakster👀
 Ｉ ｄｉｓｌｉｋｅ :
 -rcsim, p3d0fīl@, tcoal, @g3 pl@y3rS making fun of sÚícid@L ppl, liars etc etc. dont even try to lie(alx) 😂 + Tiktok
 
+<img width="220" height="287" alt="1000055984" src="https://github.com/user-attachments/assets/a9dc1cfa-59b3-4cc3-a553-85b4a6556fe3" />
  
+
+
+
 
 fandoms I'ᗰ 𝙞𝙣:
 - Creepypasta, Mlbb, JJK, BLLK, Ranfren, FNAF, FNF, NTE, Genshin, Zzz, P1, P2, P3, P4.. 5...6 , PJSK, TFC and other visual ₙₒᵥₑₗₛ, analog horrors, Slow Damage, Dramatic Murder, Balan wonderworld , Steps etc etc I forgor the rest😭
