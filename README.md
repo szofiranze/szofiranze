@@ -91,6 +91,7 @@ fandoms I'ᗰ 𝙞𝙣:
  
 <img width="736" height="660" alt="1000055959" src="https://github.com/user-attachments/assets/0ff4ec1f-d343-42fe-90aa-3b809dd120e7" /> peak
 
+<img width="2664" height="1200" alt="1000056263" src="https://github.com/user-attachments/assets/ec479cde-86c8-4284-a292-f8f1afdccc54" />
 
 
 arts !! (not all) 
@@ -113,3 +114,8 @@ idk boiii
 <img width="736" height="687" alt="1000055971" src="https://github.com/user-attachments/assets/af004914-7dda-409b-8d30-80d4e2fbb6dc" />
 <img width="735" height="415" alt="1000056149" src="https://github.com/user-attachments/assets/06f466f2-426d-4e5a-8350-28491f3111f9" />
 
+<img width="735" height="641" alt="1000056260" src="https://github.com/user-attachments/assets/2f9c1920-0d7c-4e12-844d-f7773e57469b" />
+<img width="470" height="425" alt="1000056118" src="https://github.com/user-attachments/assets/6fd5d456-a8f2-405f-a8ac-9d4259029788" />
+<img width="735" height="638" alt="1000056027" src="https://github.com/user-attachments/assets/4aafad7a-7742-4f00-b4a8-7f18a27367c0" />
+<img width="480" height="493" alt="1000056028" src="https://github.com/user-attachments/assets/c4e3e913-d7e9-4e41-92e8-7ee1e2bbaf9d" />
+<img width="736" height="733" alt="1000056026" src="https://github.com/user-attachments/assets/aaaa36a8-c515-49bc-bbad-3f16dfe9271b" />
