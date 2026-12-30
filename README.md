@@ -10,12 +10,12 @@ https://www.instagram.com/reel/DLnKwX5sHcQ/?jplx=MTBsY3pldXVtYWtnYg==
 
 (𝘛𝘏𝘈𝘕𝘒 𝘜 𝘋𝘈𝘝𝘐𝘋!!!) 
 
+♡
+
+ꈍ◡ꈍ ᗩՏK ᗰᗴ Iᖴ Yᗩᒪᒪ ᗯᗩᑎT ᗰᗴ TO ᗰᗩKᗴ ՏKIᑎՏ ᖴOᖇ YOᑌ! ! 
 
 
-ꈍ◡ꈍ ᗩՏK ᗰᗴ Iᖴ Yᗩᒪᒪ ᗯᗩᑎT ᗰᗴ TO ᗰᗩKᗴ ՏKIᑎՏ ᖴOᖇ YOᑌ! 
-
-<img width="1200" height="2664" alt="1000056672" src="https://github.com/user-attachments/assets/be23148b-703c-46ba-be0f-bc08c95a4967" /> (heh don't copy) 
-
+♡
   .    𝘩𝘶𝘯𝙜𝙖𝙧𝙞𝙖𝙣/ₛₗₒᵥₐₖ/ᵉⁿᵍˡᶦˢʰ  . 
 
 
