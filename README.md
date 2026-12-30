@@ -6,9 +6,9 @@ https://www.instagram.com/reel/DLnKwX5sHcQ/?jplx=MTBsY3pldXVtYWtnYg==
 
 !! 8ₜₑₑₙ  !! .    𝘣𝘪𝘴𝘦𝘹𝘶𝘢𝘭 ♡
 
+<img width="2000" height="2000" alt="1000056623" src="https://github.com/user-attachments/assets/8feb2c1d-bc89-4c51-a861-124349c51dca" />
 
-<img width="739" height="415" alt="1000055997" src="https://github.com/user-attachments/assets/758b272b-9b03-4cb3-b3a4-2ff3a0d21eef" />
-
+𝘛𝘏𝘈𝘕𝘒 𝘜 𝘋𝘈𝘝𝘐𝘋!!! 
 
 ꈍ◡ꈍ ᗩՏK ᗰᗴ Iᖴ Yᗩᒪᒪ ᗯᗩᑎT ᗰᗴ TO ᗰᗩKᗴ ՏKIᑎՏ ᖴOᖇ YOᑌ! 
 
