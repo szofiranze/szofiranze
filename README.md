@@ -8,7 +8,7 @@ https://www.instagram.com/reel/DLnKwX5sHcQ/?jplx=MTBsY3pldXVtYWtnYg==
 
 <img width="2000" height="2000" alt="1000056623" src="https://github.com/user-attachments/assets/8feb2c1d-bc89-4c51-a861-124349c51dca" />
 
-(𝘛𝘏𝘈𝘕𝘒 𝘜 𝘋𝘈𝘝𝘐𝘋!!!) 
+
 
 ♡
 
@@ -90,8 +90,7 @@ fandoms I'ᗰ 𝙞𝙣:
 
 <img width="736" height="920" alt="1000055506" src="https://github.com/user-attachments/assets/35827c12-ec35-4edf-bf91-845ee3875de2" /> (Art 𝐁𝐲 𝙇𝙖𝙡𝙖𝙩𝙤𝙡𝙖𝙩𝙩𝙤 on Instagram!!) peak artist I recommend a follow for them!! -ₗₒᵥₑ ₜₕᵢₛ. ᵥₐₘₚᵢᵣₑ! 
 
-<img width="2664" height="1200" alt="1000055773" src="https://github.com/user-attachments/assets/9eaca915-6312-4d80-9a59-b286e4eb0b28" />
-!<img<img width="220" height="287" alt="1000055984" src="https://github.com/user-attachments/assets/0dd7953a-bf38-41d4-84dc-ae8cca18963c" />
+
  
 <img width="736" height="660" alt="1000055959" src="https://github.com/user-attachments/assets/0ff4ec1f-d343-42fe-90aa-3b809dd120e7" /> peak
 
