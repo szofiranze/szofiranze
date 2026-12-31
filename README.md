@@ -15,6 +15,13 @@ https://www.instagram.com/reel/DLnKwX5sHcQ/?jplx=MTBsY3pldXVtYWtnYg==
 ꈍ◡ꈍ ᗩՏK ᗰᗴ Iᖴ Yᗩᒪᒪ ᗯᗩᑎT ᗰᗴ TO ᗰᗩKᗴ ՏKIᑎՏ ᖴOᖇ YOᑌ! ! 
 
 
+
+https://github.com/user-attachments/assets/af2c23c6-5aaa-4528-a2ba-65d2d2563590
+
+
+
+
+
 ♡
   .    𝘩𝘶𝘯𝙜𝙖𝙧𝙞𝙖𝙣/ₛₗₒᵥₐₖ/ᵉⁿᵍˡᶦˢʰ  . 
 
