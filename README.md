@@ -132,3 +132,13 @@ idk boiii
 <img width="239" height="280" alt="1000056393" src="https://github.com/user-attachments/assets/39503b5e-67cf-468c-90ef-8dc0e6eaada9" />
 <img width="720" height="621" alt="1000056390" src="https://github.com/user-attachments/assets/c69ebde6-4a7b-4449-a039-706fda968f11" />
 <img width="574" height="574" alt="1000056391" src="https://github.com/user-attachments/assets/95b5f7a0-c2b9-496b-bd36-835709285584" />
+<img width="736" height="1104" alt="1000056707" src="https://github.com/user-attachments/assets/b1796f2c-fa07-4e82-a59c-23357bfb86f5" />
+<img width="735" height="552" alt="1000056712" src="https://github.com/user-attachments/assets/01e42c18-5bfb-429a-bf8f-7fff2423246f" />
+<img width="736" height="736" alt="1000056718" src="https://github.com/user-attachments/assets/d801dac0-ffdd-4d98-a111-eb9ce111c4e9" />
+<img width="736" height="736" alt="1000056719" src="https://github.com/user-attachments/assets/1791726c-4da3-4c19-85d2-1b29f97d08fe" />
+<img width="736" height="736" alt="1000056725" src="https://github.com/user-attachments/assets/05463fe3-2479-4ae5-add6-48430a3b168e" />
+<img width="735" height="1112" alt="1000056722" src="https://github.com/user-attachments/assets/a2457671-f775-464e-80d8-d1f1b7966e76" />
+<img width="736" height="736" alt="1000056730" src="https://github.com/user-attachments/assets/30153236-bb89-4891-9e4a-cd9d112c4065" />
+<img width="736" height="414" alt="1000056731" src="https://github.com/user-attachments/assets/615192e7-d540-4b3d-b93e-9f12b1a6bfd9" />
+<img width="2664" height="1200" alt="1000056759" src="https://github.com/user-attachments/assets/f9404796-d39d-4b42-8f21-fe404e9ab618" />
+my idols
