@@ -8,7 +8,8 @@ https://www.instagram.com/reel/DLnKwX5sHcQ/?jplx=MTBsY3pldXVtYWtnYg==
 
 <img width="2000" height="2000" alt="1000056623" src="https://github.com/user-attachments/assets/8feb2c1d-bc89-4c51-a861-124349c51dca" />
 
-
+My love ❤
+<img width="2664" height="1200" alt="1000056759" src="https://github.com/user-attachments/assets/787a3df8-abc6-42ec-93e6-b08d715b8f7d" />
 
 ♡
 
@@ -43,6 +44,7 @@ I'm a bit of a freakster👀
 
 
 𝙢𝙮 𝙩𝙤𝙥 𝙛𝙖𝙫𝙤𝙧𝙞𝙩𝙚 𝙔𝙤𝙪𝙩𝙪𝙗𝙚𝙧𝙨!! 
+<img width="498" height="362" alt="1000056797" src="https://github.com/user-attachments/assets/d16a463e-9c07-4842-ba0b-f3939c689ac9" /> BAIBYEEEEEE
 
 1- Balarke 
 <img width="640" height="1137" alt="1000055560" src="https://github.com/user-attachments/assets/fc902c18-a004-438f-b3c7-cc31f8d88f25" />
@@ -145,5 +147,8 @@ idk boiii
 <img width="735" height="1112" alt="1000056722" src="https://github.com/user-attachments/assets/a2457671-f775-464e-80d8-d1f1b7966e76" />
 <img width="736" height="736" alt="1000056730" src="https://github.com/user-attachments/assets/30153236-bb89-4891-9e4a-cd9d112c4065" />
 <img width="736" height="414" alt="1000056731" src="https://github.com/user-attachments/assets/615192e7-d540-4b3d-b93e-9f12b1a6bfd9" />
-<img width="2664" height="1200" alt="1000056759" src="https://github.com/user-attachments/assets/f9404796-d39d-4b42-8f21-fe404e9ab618" />
 my idols
+<img width="498" height="394" alt="1000056795" src="https://github.com/user-attachments/assets/a233de36-82b9-4365-9c56-97985cfe57e3" />
+<img width="200" height="168" alt="1000056798" src="https://github.com/user-attachments/assets/2db72670-f690-4646-aa04-331e2dc03af8" />
+<img width="498" height="281" alt="1000056799" src="https://github.com/user-attachments/assets/4e6b990b-dff5-44e3-ba7b-09e50805492a" />
+<img width="498" height="383" alt="1000056800" src="https://github.com/user-attachments/assets/5dd8e37b-9677-4ebb-a144-578621377c10" />
