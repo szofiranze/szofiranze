@@ -94,7 +94,6 @@ fandoms I'ᗰ 𝙞𝙣:
  
 <img width="736" height="660" alt="1000055959" src="https://github.com/user-attachments/assets/0ff4ec1f-d343-42fe-90aa-3b809dd120e7" /> peak
 
-<img width="2664" height="1200" alt="1000056263" src="https://github.com/user-attachments/assets/ec479cde-86c8-4284-a292-f8f1afdccc54" />
 
 
 arts !! (not all) 
