@@ -4,7 +4,8 @@
  know more about me on my straw! 
 
 ‧꒰ა ໒꒱  ~
-<img width="735" height="603" alt="1000056878" src="https://github.com/user-attachments/assets/b7aaadae-878b-4761-9c89-da0d5436892a" />
+<img width="736" height="1104" alt="1000056839" src="https://github.com/user-attachments/assets/5095a374-c7e7-4808-bd15-ab5b4510154e" />
+
 
  
  I follow back, and sign back!       
