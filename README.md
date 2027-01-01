@@ -4,7 +4,7 @@
  know more about me on my straw! 
 
 ‧꒰ა ໒꒱  ~
-<img width="736" height="1104" alt="1000056839" src="https://github.com/user-attachments/assets/5095a374-c7e7-4808-bd15-ab5b4510154e" />
+<img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/51dbd568-9e24-47dc-a1a8-8f1cf08a1b7c" />
 
 
  
