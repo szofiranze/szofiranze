@@ -14,12 +14,12 @@
 
  I follow back, and sign back! 
    
-      <p align="center">
-  <a href="https://luvthvamp.atabook.org/">
+      
+  <<a href="https://atabook.org">
     <img src="https://shields.io" alt="ATA" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://remille.straw.page">
+  <a href="https://straw.page">
     <img src="https://shields.io" alt="STRAW" />
   </a>
 </p>
