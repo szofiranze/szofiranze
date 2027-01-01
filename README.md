@@ -4,6 +4,9 @@
  know more about me on my straw! 
 
 ‧꒰ა ໒꒱  ~
+<img width="735" height="603" alt="1000056878" src="https://github.com/user-attachments/assets/b7aaadae-878b-4761-9c89-da0d5436892a" />
+
+ 
  I follow back, and sign back!       
   <<a href="https://atabook.org">
     <img src="https://shields.io" alt="ATA" />
@@ -15,5 +18,5 @@
 </p>
 
 
- https://luvthvamp.atabook.org/
+ 
  <img width="1007" height="552" alt="1000056851" src="https://github.com/user-attachments/assets/e6f5fd27-4263-4e5c-b2eb-9c0aa4c9343e" />
