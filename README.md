@@ -1,3 +1,2 @@
-<img width="735" height="413" alt="1000056829" src="https://github.com/user-attachments/assets/a8a2894a-6a0f-454e-a024-15e470c0cfef" />
+<img width="344" height="266" alt="1000056863" src="https://github.com/user-attachments/assets/3f6f19af-474a-4908-99e2-7deaf8c8c39a" />
 
- w. I. P
