@@ -1,5 +1,5 @@
 <img width="1500" height="500" alt="1000056919" src="https://github.com/user-attachments/assets/27da06d7-4aa7-4832-ab92-6fea09608983" />
-ㅤㅤㅤㅤㅤ♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ✦ㅤㅤㅤㅤㅤㅤㅤ.ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ.ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ✧ㅤㅤㅤㅤ♡  ㅤㅤㅤ. ㅤㅤㅤㅤㅤㅤㅤㅤㅤ✦
+ㅤㅤㅤㅤㅤ♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ✦ㅤㅤㅤㅤㅤㅤㅤ.ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ.ㅤㅤㅤㅤㅤ    𑣲    .   𓏵  .   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ✧ㅤㅤㅤㅤ♡  ㅤㅤㅤ. ㅤㅤㅤㅤㅤㅤㅤㅤㅤ✦
 <img width="736" height="981" alt="1000056921" src="https://github.com/user-attachments/assets/6d4b315b-1aa7-4056-ab2d-2de8bf3547d3" />
 
  know more about me on my straw! 
