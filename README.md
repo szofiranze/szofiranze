@@ -6,7 +6,8 @@ https://remille.straw.page
 ‧꒰ა  🎀  ໒꒱  ~
 
 
-<img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/51dbd568-9e24-47dc-a1a8-8f1cf08a1b7c" />
+<img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/51dbd568-9e24-47dc-a1a8-8f1cf08a1b7c" /><img width="2000" height="2000" alt="1000056623" src="https://github.com/user-attachments/assets/37ff6a82-910d-48b4-af14-c6dcf614d785" />
+
 
 
  
