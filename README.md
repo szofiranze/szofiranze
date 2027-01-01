@@ -1,14 +1,12 @@
-<img width="1500" height="500" alt="1000056862" src="https://github.com/user-attachments/assets/af0e83f7-4d9b-46d9-9916-1bb2180d5316" />
+<img width="1500" height="500" alt="1000056919" src="https://github.com/user-attachments/assets/27da06d7-4aa7-4832-ab92-6fea09608983" />
+
 
 <img width="736" height="981" alt="1000056867" src="https://github.com/user-attachments/assets/2de2cd88-d009-47b7-a99b-4c0a0f44d2d7" />
  know more about me on my straw! 
 https://remille.straw.page
 ‧꒰ა  🎀  ໒꒱  ~
 
-
-<img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/51dbd568-9e24-47dc-a1a8-8f1cf08a1b7c" />
-
-
+<img width="1254" height="1254" alt="1000056918" src="https://github.com/user-attachments/assets/0b7e2662-8310-421d-a718-3da895f2fe0a" />
 
  
  I follow back, and sign back!       
