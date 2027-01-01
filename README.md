@@ -2,22 +2,17 @@
 
 <img width="736" height="981" alt="1000056867" src="https://github.com/user-attachments/assets/2de2cd88-d009-47b7-a99b-4c0a0f44d2d7" />
  know more about me on my straw! 
+https://remille.straw.page
+‧꒰ა  🎀  ໒꒱  ~
 
-‧꒰ა ໒꒱  ~
+
 <img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/51dbd568-9e24-47dc-a1a8-8f1cf08a1b7c" />
 
 
  
  I follow back, and sign back!       
-  <<a href="https://atabook.org">
-    <img src="https://shields.io" alt="ATA" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://straw.page">
-    <img src="https://shields.io" alt="STRAW" />
-  </a>
-</p>
-
+  
+https://luvthvamp.atabook.org/
 
  
  <img width="1007" height="552" alt="1000056851" src="https://github.com/user-attachments/assets/e6f5fd27-4263-4e5c-b2eb-9c0aa4c9343e" />
