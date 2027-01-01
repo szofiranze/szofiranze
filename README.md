@@ -4,8 +4,9 @@
  know more about me on  
  https://remille.straw.page ! 
 
+♡
 
-╰┈➤ <img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/2a9210db-e23c-4965-9aea-5c13efd1924a" />
+ <img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/2a9210db-e23c-4965-9aea-5c13efd1924a" />
 
 
 ‧꒰ა ໒꒱  ~
@@ -13,7 +14,7 @@
 
  I follow back, and sign back! 
    
-     ‧꒰ა ໒꒱  ...  
+      
 
 
  https://luvthvamp.atabook.org/
