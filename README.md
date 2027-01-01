@@ -8,13 +8,12 @@
 ╰┈➤ <img width="736" height="414" alt="1000056818" src="https://github.com/user-attachments/assets/2a9210db-e23c-4965-9aea-5c13efd1924a" />
 
 
-
-.   𑣲    .      🎀      .      𓏵      . 
+‧꒰ა ໒꒱  ~
 
 
  I follow back, and sign back! 
    
-     ˚₊‧✩ ˚₊‧꒰ა ʚིᵋº̣̥͙̣̥͙ᵌɞྀ ໒꒱ ‧₊˚ ✩‧₊˚
+     ‧꒰ა ໒꒱  ...  
 
 
  https://luvthvamp.atabook.org/
