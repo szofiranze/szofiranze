@@ -1,7 +1,8 @@
 <img width="1500" height="500" alt="1000056919" src="https://github.com/user-attachments/assets/27da06d7-4aa7-4832-ab92-6fea09608983" />
 
 
-<img width="736" height="981" alt="1000056867" src="https://github.com/user-attachments/assets/2de2cd88-d009-47b7-a99b-4c0a0f44d2d7" />
+<img width="736" height="981" alt="1000056921" src="https://github.com/user-attachments/assets/6d4b315b-1aa7-4056-ab2d-2de8bf3547d3" />
+
  know more about me on my straw! 
 https://remille.straw.page
 ‧꒰ა  🎀  ໒꒱  ~
